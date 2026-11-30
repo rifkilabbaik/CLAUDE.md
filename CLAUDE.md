@@ -1,88 +1,16 @@
 # Aturan Kerja Proyek
 
-## 0. Pengaturan app
-Untuk setiap app baru, cukup ubah bagian ini.
-- Nilai "bawaan" berarti mengikuti in-template (desain Bestee).
-- Nilai yang dikosongkan akan ditanyakan saat diskusi.
-- Nilai di bagian ini mengalahkan nilai di bagian lain dan di template.
-
-### Identitas
-Jika repo berisi lebih dari satu app, salin blok ini untuk setiap app.
-- Nama app:
-- Nama pendek di layar HP (maksimal 12 huruf):
-- Fungsi (satu kalimat, dipakai juga untuk meta description):
-- Perangkat utama: HP
-- Domain:
-
-### Logo dan ikon app
-- Logo: bawaan (logo teks dari nama app). Ganti dengan "file terlampir" jika saya melampirkan logo.
-- Ikon app 192 dan 512 (maskable): dibuat dari logo
-- Warna latar ikon app: warna utama palet bawaan
-
-### Warna
-- Palet tersedia: Oranye, Hijau, Biru
-- Kode warna utama per palet: bawaan
-- Palet bawaan: Oranye
-- Pemetaan palet ke brand atau role:
-- Tema bawaan: Otomatis
-- Pengguna boleh mengganti palet dan tema: ya
-
-### Font
-- Font judul dan angka besar: Fredoka
-- Font teks isi: Nunito
-- Tebal teks isi: 700
-
-### Ikon dan grafik
-- Set ikon: Heroicons outline 24px
-- Grafik: Recharts
-
-### Bentuk dan gerak
-- Radius kartu: 30px
-- Tombol: bentuk pil, tinggi 50px
-- Radius kolom isian: 16px
-- Animasi memantul kecil: ya
-
-### Ukuran layar
-- Batas HP dan layar lebar: 900px
-- Menu bawah: tinggi 74px, lebar maksimal 528px, maksimal 4 item
-- Lebar sidebar: 248px
-- Lebar konten maksimal: 1100px
-- Batas dropdown Pilih menjadi lembar bawah: 640px
-- Tinggi maksimal lembar bawah: 78% layar
-- Kolom cari di Pilih muncul jika pilihan lebih dari: 6
-
-### Bahasa dan format
-- Bahasa: Indonesia
-- Zona waktu: Asia/Jakarta
-- Format uang: Rp 12.500
-- Format tanggal: 30 Nov 2026
-
-### Stack dan login
-- Stack: (kosongkan agar ditanyakan, atau isi A atau B)
-- Metode login: Google
-
-### Keamanan
-- Ambang skor reCAPTCHA: 0,5
-- Lama cache verifikasi token: 5 menit
-- Batas request per email per menit: 30
-- Backup spreadsheet (Stack B): setiap minggu
-
-### Kerja
-- Maksimal layar mockup per app: 4
-- Panjang maksimal pesan commit: 60 karakter
-
 ## 1. Alur kerja
 
 ### Diskusi
-- Baca bagian 0 lebih dulu.
 - Saya menjelaskan aplikasinya lebih dulu. Jangan membuat, mengubah, atau menghapus apa pun sebelum saya mengetik **"buat"**. Termasuk file, database, spreadsheet, proyek Apps Script, pengaturan Firebase, reCAPTCHA, dan deployment. Satu-satunya pengecualian adalah mockup hemat.
 - Diskusikan semua hal sampai final, dengan urutan:
-  1. Pilihan stack (bagian 3), jika belum diisi di bagian 0
+  1. Pilihan stack (bagian 3), selalu ditanyakan pertama
   2. Jumlah app dalam repo, fungsi, dan perangkat utama masing-masing
   3. Fitur, halaman, dan alur penggunaan
   4. Pengguna, role, hak akses, dan menu yang dilihat setiap role
   5. Data, definisi angka, dan contoh angka untuk tes perhitungan
-  6. Pengaturan app: tanyakan nilai bagian 0 yang masih kosong, lalu tampilkan seluruh bagian 0 dalam satu ringkasan untuk saya konfirmasi
+  6. Desain: pemetaan palet ke pengguna, brand, atau role, serta nama, logo, dan ikon app. Hal lain mengikuti template dan bagian 9, kecuali saya minta diubah.
   7. Mockup hemat untuk memastikan gambaran tampilan
   8. Perkiraan jumlah pemakaian per bulan, untuk mengecek kuota reCAPTCHA dan layanan lain
   9. Perlu atau tidaknya panduan PDF per role, deploy otomatis, dan tugas terjadwal
@@ -92,15 +20,14 @@ Jika repo berisi lebih dari satu app, salin blok ini untuk setiap app.
   - Pilihan bernomor, maksimal 4
   - Satu pilihan diberi tanda "(rekomendasi)"
 - Setelah semua final, tampilkan ringkasan keputusan final dan langkah manual yang harus saya selesaikan sebelum pembuatan (bagian 2). Lalu tunggu saya mengetik "buat".
-- Setelah "buat", isi nilai bagian 0 yang tadinya kosong dengan hasil diskusi.
 
 ### Mockup hemat
 Tujuannya memberi gambaran tampilan yang jelas sebelum "buat", dengan usaha sekecil mungkin.
-- Dibuat setelah fitur, halaman, role, menu, dan bagian 0 disepakati. Tanyakan dulu sebelum membuatnya.
+- Dibuat setelah fitur, halaman, role, dan menu disepakati. Tanyakan dulu sebelum membuatnya.
 - Bentuknya satu file HTML statis per app: mockup/NAMA_APP.html. Tanpa build, tanpa instal paket, tanpa framework.
-- Memakai tema.css, ikon dari template, dan nilai bagian 0, agar tampilannya sama dengan hasil akhir.
+- Memakai tema.css dan ikon dari template, agar tampilannya sama dengan hasil akhir.
 - Isi:
-  - Hanya layar yang paling menentukan, maksimal sesuai bagian 0.
+  - Hanya layar yang paling menentukan, maksimal 4 per app.
   - Data fiktif yang realistis, 3 sampai 5 baris per daftar.
   - Menu sesuai role. Jika menu berbeda per role, tampilkan role utama dan sebutkan perbedaannya.
   - Tombol kecil di atas untuk beralih HP atau laptop, tema terang atau gelap, dan palet. Hanya ini yang memakai JavaScript.
@@ -118,7 +45,6 @@ Tujuannya memberi gambaran tampilan yang jelas sebelum "buat", dengan usaha seke
 - Selesai berarti sudah ter-deploy dan bisa dibuka dari perangkat pengguna.
 - Untuk in-template sendiri, selesai berarti halaman contoh berjalan di lokal dan semua tes lulus. Template tidak di-deploy.
 - Pada app baru: kode akses data untuk stack yang tidak dipilih dan halaman contoh dari template dihapus.
-- Nilai bagian 0 diterapkan ke tema.css, palet.js, manifest, dan config. Nilai yang sama tidak ditulis di banyak tempat.
 - Jika muncul hal yang belum diputuskan saat diskusi dan menyangkut fitur, tampilan, data, atau keamanan: berhenti dan tanyakan.
 - Hal teknis kecil yang tidak menyangkut hal di atas diputuskan sendiri dan dilaporkan di akhir.
 - Setelah selesai:
@@ -151,7 +77,7 @@ Untuk hal yang tidak bisa diakses atau dilakukan Claude (membuat repo, login aku
 - Tandai langkah yang harus selesai sebelum Claude bisa melanjutkan.
 
 ## 3. Pilihan stack
-Ditanyakan pertama di setiap proyek app baru, kecuali sudah diisi di bagian 0:
+Pertanyaan pertama di setiap proyek app baru:
 
 1. **Stack A: Firebase penuh.** Hosting, Authentication, Firestore, dan Cloud Functions bila perlu.
 2. **Stack B: Firebase + Apps Script.** Firebase Hosting dan Authentication, Apps Script sebagai API, Spreadsheet sebagai database.
@@ -168,15 +94,15 @@ Bagian yang tidak sesuai stack terpilih diabaikan. in-template menyediakan kedua
 ### Template
 - Setiap app baru dibuat dari repo in-template, yang berisi struktur, tema, dan komponen dari desain Bestee.
 - Jangan membuat ulang struktur, tema, atau komponen yang sudah ada di template.
-- Urutan acuan: bagian 0, lalu template, lalu bagian 9. Jika template dan bagian 9 berbeda, ikuti template dan laporkan perbedaannya.
-- Saat mengerjakan in-template sendiri: tanpa fitur, data, perhitungan, nama brand, atau role khusus satu app. Bagian 0 di template berisi nilai bawaan Bestee.
+- Jika template dan aturan di bagian 9 berbeda, ikuti template dan laporkan perbedaannya.
+- Saat mengerjakan in-template sendiri: tanpa fitur, data, perhitungan, nama brand, atau role khusus satu app.
 
 ### Struktur
 Satu repo bisa berisi satu atau lebih PWA yang memakai satu database.
 
 | Folder | Isi |
 |---|---|
-| apps/NAMA_APP/ | Satu folder per app, masing-masing dengan manifest, nama, logo, dan ikon sendiri |
+| apps/NAMA_APP/ | Satu folder per app, masing-masing dengan manifest, nama, dan ikon sendiri |
 | shared/src/ | Bersama untuk semua app: akses data, perlindungan reCAPTCHA, modul perhitungan, tema.css, palet.js, dan komponen UI di ui/ |
 | shared/vite/ | Config build bersama: PWA dan CSP |
 | apps-script/ | Khusus Stack B: kode Apps Script untuk clasp |
@@ -189,14 +115,14 @@ Satu repo bisa berisi satu atau lebih PWA yang memakai satu database.
 - Akses data dan pemanggilan reCAPTCHA hanya lewat shared/src. App tidak memanggil Firebase, API, atau reCAPTCHA langsung.
 - Semua komponen tampilan ada di shared/src/ui. App tidak membuat versi sendiri dari komponen yang sudah ada.
 - Komponen baru yang bisa dipakai ulang ditaruh di shared/src/ui.
-- Pemetaan palet ke pengguna, brand, atau role hanya diatur di shared/src/palet.js, sesuai bagian 0.
+- Pemetaan palet ke pengguna, brand, atau role hanya diatur di shared/src/palet.js.
 - Nama file, komponen, dan fungsi domain memakai bahasa Indonesia (contoh: Pilih, skor.js, tema.css).
 
 ## 5. Git
 - Selalu di branch main. Tanpa branch baru, tanpa branch bernama acak, tanpa pull request.
 - Pesan commit:
   - Satu baris, bahasa Indonesia
-  - Panjang maksimal sesuai bagian 0
+  - Maksimal 60 karakter
   - Tanpa emoji dan tanpa tanda em dash
 - Tanpa Claude atau AI sebagai kontributor:
   - Tanpa Co-Authored-By
@@ -238,7 +164,7 @@ Satu repo bisa berisi satu atau lebih PWA yang memakai satu database.
 - Data yang jarang berubah disimpan sementara di CacheService dan dihapus dari cache saat diubah.
 - Satu pintu masuk: doPost. Fungsi internal diberi akhiran garis bawah (_).
 - Respons selalu JSON dengan bentuk yang sama ({ ok, data } atau { ok, kode }), karena Web App selalu mengembalikan status 200.
-- appsscript.json: runtime V8, timeZone sesuai bagian 0, oauthScopes ditulis eksplisit dan seminimal mungkin.
+- appsscript.json: runtime V8, timeZone Asia/Jakarta, oauthScopes ditulis eksplisit dan seminimal mungkin.
 - Frontend memanggil API dengan POST, body JSON, dan Content-Type text/plain, karena Apps Script tidak menangani preflight CORS.
 - Halaman mengambil data yang sudah dirangkum dalam satu panggilan, bukan banyak panggilan kecil.
 
@@ -248,7 +174,7 @@ Satu repo bisa berisi satu atau lebih PWA yang memakai satu database.
 - Uang disimpan sebagai bilangan bulat rupiah.
 - Input angka diurai oleh satu fungsi bersama yang memahami format Indonesia ("12.500" adalah dua belas ribu lima ratus).
 - Tanggal disimpan sebagai teks YYYY-MM-DD.
-- Zona waktu sesuai bagian 0, sama di semua tempat: server, database atau spreadsheet, dan frontend.
+- Zona waktu Asia/Jakarta di semua tempat: server, database atau spreadsheet, dan frontend.
 - Data rujukan (produk, toko, kategori, kriteria) diambil dari master dengan id, bukan diketik bebas.
 - Item yang tidak dipakai lagi dinonaktifkan, tidak dihapus, agar data lama tetap terhitung.
 - Input ganda dicegah dengan aturan keunikan data dan id unik per kiriman.
@@ -267,42 +193,46 @@ Satu repo bisa berisi satu atau lebih PWA yang memakai satu database.
   - Tagline berlebihan
   - Ikon kilau
   - Gradien ungu generik
-- Bahasa sesuai bagian 0, lugas, dengan istilah yang sama di semua halaman dan app.
-- Format uang dan tanggal sesuai bagian 0.
+- Bahasa Indonesia yang lugas, dengan istilah yang sama di semua halaman dan app.
+- Format angka id-ID: Rp 12.500, tanggal 30 Nov 2026.
 - Error dan state kosong: satu kalimat pendek dan satu tombol aksi.
 
 ## 9. Desain dan komponen
-Semua app mengikuti desain keluarga app "-in" yang berasal dari Bestee. Semua nilai font, ikon, warna, ukuran, dan bentuk diambil dari bagian 0. Bagian ini menjelaskan cara memakainya.
+Semua app mengikuti desain keluarga app "-in" yang berasal dari Bestee. Sumber utamanya adalah in-template. Bagian ini menjadi acuan saat template dibuat atau diperbarui.
 
 ### Dasar
-- Font dipasang lewat npm (@fontsource), bukan CDN.
-- Satu set ikon saja, sesuai bagian 0. Tidak mencampur set ikon lain.
-- Grafik hanya di halaman yang butuh grafik.
+- Font: Fredoka untuk judul dan angka besar, Nunito untuk teks isi (tebal 700). Dipasang lewat npm (@fontsource), bukan CDN.
+- Ikon: Heroicons, gaya outline 24px. Tidak mencampur set ikon lain.
+- Grafik: Recharts, hanya di halaman yang butuh grafik.
 - Semua warna, radius, dan bayangan diambil dari token di tema.css. Tanpa kode warna langsung di komponen.
-- Logo dan ikon app sesuai bagian 0. Jika logo dilampirkan, ikon 192 dan 512 (maskable) dibuat dari logo itu dengan ruang aman yang cukup.
 
 ### Warna dan tema
+- Palet standar:
+  - Oranye (bawaan)
+  - Hijau
+  - Biru
 - Palet dipilih otomatis sesuai pengguna, brand, atau role, mengikuti palet.js.
-- Tema: Terang, Gelap, atau Otomatis (mengikuti perangkat). Bawaannya sesuai bagian 0.
-- Jika diizinkan di bagian 0, palet dan tema bisa diganti di Pengaturan, halaman Tampilan, dan disimpan di perangkat.
-- Setiap palet dibuat lengkap untuk tema terang dan gelap.
+- Tema: Terang, Gelap, atau Otomatis (mengikuti perangkat).
+- Palet dan tema bisa diganti di Pengaturan, halaman Tampilan, dan disimpan di perangkat.
+- Palet baru hanya ditambahkan jika diputuskan saat diskusi, dan dibuat lengkap untuk tema terang dan gelap.
 
 ### Bentuk dan gerak
-- Kartu membulat, tombol berbentuk pil, dan kolom isian membulat, dengan ukuran sesuai bagian 0.
-- Bayangan lembut.
-- Animasi memantul kecil jika diaktifkan di bagian 0, dan otomatis mati jika perangkat meminta gerakan dikurangi (prefers-reduced-motion).
+- Kartu membulat, radius 30px.
+- Tombol berbentuk pil, tinggi 50px.
+- Kolom isian radius 16px.
+- Bayangan lembut, animasi memantul kecil.
+- Animasi otomatis mati jika perangkat meminta gerakan dikurangi (prefers-reduced-motion).
 
 ### Navigasi per ukuran layar
-Batas layar dan semua ukuran sesuai bagian 0.
 
-| | HP (di bawah batas) | Layar lebar (batas ke atas) |
+| | HP (di bawah 900px) | Layar lebar (900px ke atas) |
 |---|---|---|
-| Menu utama | Menu bawah melayang dan membulat | Sidebar kiri, khusus app yang diutamakan untuk laptop |
+| Menu utama | Menu bawah melayang: tinggi 74px, membulat, lebar maksimal 528px | Sidebar kiri 248px, khusus app yang diutamakan untuk laptop |
 | Pengaturan | Ikon gerigi di kanan atas | Menu di sidebar |
-| Konten | Satu kolom | Lebar maksimal sesuai bagian 0, bisa dua kolom |
+| Konten | Satu kolom | Maksimal 1100px, bisa dua kolom |
 
 - App yang diutamakan untuk HP tidak memakai sidebar.
-- Menu bawah hanya ditampilkan untuk role yang butuh berpindah halaman.
+- Menu bawah maksimal 4 item. Hanya ditampilkan untuk role yang butuh berpindah halaman.
 - Item menu setiap role ditentukan saat diskusi.
 - Topbar: tombol kembali (opsional), logo, judul halaman, dan ikon gerigi.
 
@@ -317,9 +247,9 @@ Batas layar dan semua ukuran sesuai bagian 0.
 
 ### Dropdown (komponen Pilih)
 - Tidak memakai dropdown bawaan browser.
-- Di bawah batas Pilih di bagian 0: lembar dari bawah layar, membulat di atas, tinggi maksimal sesuai bagian 0.
-- Di atas batas itu: melayang tepat di bawah kolomnya.
-- Kolom cari muncul otomatis jika jumlah pilihan melebihi angka di bagian 0.
+- Di HP (di bawah 640px): lembar dari bawah layar, membulat di atas, tinggi maksimal 78% layar.
+- Di layar lebar: melayang tepat di bawah kolomnya.
+- Kolom cari muncul otomatis jika pilihan lebih dari 6.
 - Bisa menambah nilai baru jika diizinkan.
 - Mendukung tombol panah, Escape, dan pembaca layar.
 
@@ -338,7 +268,7 @@ Batas layar dan semua ukuran sesuai bagian 0.
 ### Pengaturan
 - Berupa daftar tombol menu: ikon, teks, lencana jumlah (jika ada), dan panah.
 - Setiap fitur punya halaman sendiri.
-- Halaman Tampilan berisi dropdown Tema dan Warna, jika diizinkan di bagian 0.
+- Halaman Tampilan berisi dropdown Tema dan Warna.
 
 ## 10. Keamanan
 
@@ -351,22 +281,23 @@ Batas layar dan semua ukuran sesuai bagian 0.
 - User tidak bisa mengubah role, email, atau akses miliknya sendiri.
 - Validasi setiap penulisan: hanya field yang diizinkan, tipe, panjang string, dan rentang nilai.
 - Data hanya dikirim ke role yang berhak, dan hanya field yang dibutuhkan.
-- Firebase Authentication: hanya metode login di bagian 0 yang aktif. Authorized domains hanya domain di bagian 0 dan localhost.
-- API key browser dibatasi ke domain di bagian 0 lewat Google Cloud Console.
+- Firebase Authentication: hanya metode login yang dipakai yang aktif. Authorized domains hanya domain aplikasi dan localhost.
+- API key browser dibatasi ke domain aplikasi di Google Cloud Console.
 - Akun pengguna dengan role penulis atau admin disarankan memakai verifikasi 2 langkah.
 - Pesan error ke pengguna tanpa detail teknis. Tanpa fungsi, aksi, atau collection debug di versi rilis.
 
 ### reCAPTCHA
 - Memakai reCAPTCHA Enterprise dengan key berbasis skor (tanpa teka-teki), dibuat di proyek Google Cloud yang sama dengan Firebase.
 - Site key memang publik. Simpan di .env (VITE_RECAPTCHA_SITE_KEY).
-- Domain di site key produksi hanya domain di bagian 0, tanpa localhost.
+- Domain di site key produksi hanya domain aplikasi, tanpa localhost.
 - Untuk pengembangan dipakai site key terpisah atau debug token App Check. Keduanya disimpan di .env.local dan tidak pernah masuk repo.
 - Stack A: App Check memakai provider reCAPTCHA Enterprise. Enforcement diaktifkan di Firestore dan Cloud Functions setelah metrik App Check menunjukkan permintaan dari app sudah lolos.
 - Stack B:
   - Frontend meminta token reCAPTCHA dengan nama action yang sesuai sebelum aksi masuk dan setiap aksi menulis.
   - Token dikirim di body bersama ID token.
   - Apps Script memeriksa token dengan membuat assessment lewat API reCAPTCHA Enterprise, memakai API key server dari Script Properties.
-  - Ditolak jika token tidak valid, kedaluwarsa, sudah dipakai, action tidak cocok, hostname bukan domain aplikasi, atau skor di bawah ambang di bagian 0.
+  - Ditolak jika token tidak valid, kedaluwarsa, sudah dipakai, action tidak cocok, hostname bukan domain aplikasi, atau skor di bawah ambang.
+  - Ambang skor disepakati saat diskusi, bawaan 0,5.
   - Penolakan memakai pesan umum tanpa detail.
   - Hasil assessment tidak di-cache, karena setiap token hanya bisa dipakai sekali.
 - reCAPTCHA punya batas pemakaian gratis per bulan. Bandingkan dengan perkiraan pemakaian dari diskusi, dan laporkan jika mendekati batas.
@@ -399,13 +330,13 @@ Batas layar dan semua ukuran sesuai bagian 0.
 - Identitas:
   - Frontend mengirim ID token Firebase di body request, tidak pernah di URL.
   - Apps Script memverifikasi token lewat accounts:lookup Identity Toolkit, memakai API key server.
-  - Hasil verifikasi boleh disimpan di CacheService, paling lama sesuai bagian 0, agar akses yang dicabut cepat berlaku.
+  - Hasil verifikasi boleh disimpan di CacheService maksimal 5 menit, agar akses yang dicabut cepat berlaku.
 - Urutan pemeriksaan setiap request: reCAPTCHA (jika wajib), ID token, daftar akses dan role, lalu validasi data.
 - Daftar akses di sheet akses.
-- Batasi jumlah request per email per menit sesuai bagian 0, lewat CacheService.
+- Batasi jumlah request per email per menit lewat CacheService.
 - Teks dari pengguna yang diawali =, +, -, atau @ diberi awalan apostrof sebelum ditulis ke sheet, agar tidak dibaca sebagai formula.
 - Setiap penulisan memakai LockService. Pengecekan duplikat dilakukan di dalam lock.
-- Backup: salinan spreadsheet otomatis ke folder Drive pemilik lewat trigger, dengan jadwal sesuai bagian 0.
+- Backup: salinan spreadsheet otomatis setiap minggu ke folder Drive pemilik lewat trigger.
 - Setiap perubahan pengecekan akses dites, termasuk percobaan akses yang harus ditolak:
   - Logika akses, reCAPTCHA, validasi, dan perhitungan dipisah sebagai fungsi murni dan dites otomatis di lokal (tests/).
   - Lalu dites di proyek Apps Script uji dengan spreadsheet uji.
@@ -433,17 +364,16 @@ Batas layar dan semua ukuran sesuai bagian 0.
   - Folder mockup/
 
 ## 11. Standar PWA dan HTML
-- Berlaku untuk setiap app, masing-masing dengan manifest, nama, logo, dan ikon sendiri sesuai bagian 0.
+- Berlaku untuk setiap app, masing-masing dengan manifest, nama, dan ikon sendiri.
 - PWA:
-  - Manifest dengan name, short_name, dan description dari bagian 0
-  - Ikon 192 dan 512 (maskable)
+  - Manifest dengan ikon 192 dan 512 (maskable)
   - start_url
-  - theme_color sesuai palet bawaan di bagian 0
+  - theme_color sesuai palet bawaan app
   - Nama cache service worker berversi
 - HTML:
-  - Atribut lang sesuai bahasa di bagian 0 (lang="id" untuk Indonesia)
+  - Atribut lang="id"
   - viewport
-  - Meta description dari fungsi app di bagian 0
+  - Meta description
   - Meta theme-color
   - Tag Open Graph
 - README singkat berisi:
@@ -454,11 +384,10 @@ Batas layar dan semua ukuran sesuai bagian 0.
   - Cara mengatur reCAPTCHA dan App Check
   - Cara deploy
   - Cara mengatur admin pertama dan mencabut akses
-- README in-template berisi cara memulai app baru dari template, termasuk cara mengisi bagian 0.
+- README in-template berisi cara memulai app baru dari template.
 
 ## 12. Checklist sebelum push
 - [ ] Semua keputusan final dari diskusi sudah diterapkan
-- [ ] Bagian 0 terisi lengkap, dan semua nilainya terpakai di tema, palet, manifest, dan config
 - [ ] Tampilan sesuai mockup yang disetujui
 - [ ] Struktur repo sesuai bagian 4
 - [ ] Pada app baru: kode stack yang tidak dipakai dan halaman contoh sudah dihapus
@@ -475,5 +404,17 @@ Batas layar dan semua ukuran sesuai bagian 0.
 - [ ] Perhitungan dites dengan contoh angka yang disepakati, termasuk nilai nol dan data kosong
 - [ ] Input "12.500" tersimpan sebagai 12500
 - [ ] Kiriman ganda tidak tersimpan dua kali
-- [ ] Desain sesuai bagian 0 dan 9:
-  - Tanpa
+- [ ] Desain sesuai bagian 9:
+  - Tanpa kode warna langsung di komponen
+  - Navigasi benar di bawah dan di atas 900px
+  - Pilih benar di bawah dan di atas 640px
+  - Tema terang dan gelap rapi di semua palet
+- [ ] Pita mode developer tidak tampil di produksi
+- [ ] Standar PWA dan HTML (bagian 11) terpenuhi di setiap app
+- [ ] Kode tanpa komentar tidak perlu, emoji, em dash, atau console.log
+- [ ] Teks aplikasi sesuai bagian 8
+- [ ] README terbaru
+- [ ] Pesan commit sesuai bagian 5
+- [ ] Tutorial langkah manual sesuai bagian 2
+- [ ] Laporan di chat sesuai bagian 1: tanpa isi file dan tanpa artifact
+- [ ] Laporkan poin yang belum terpenuhi
